@@ -1,0 +1,253 @@
+.qa-shell {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+.hero-banner {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 2rem;
+  margin-bottom: 1rem;
+  background:
+    radial-gradient(circle at top right, rgba(247, 147, 30, 0.2), transparent 38%),
+    radial-gradient(circle at bottom left, rgba(66, 133, 244, 0.22), transparent 34%),
+    linear-gradient(130deg, rgba(11, 19, 43, 0.94), rgba(6, 14, 30, 0.98));
+  color: #f5f2e8;
+  box-shadow: 0 20px 40px rgba(8, 14, 32, 0.35);
+  animation: appear 520ms ease-out;
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.82rem;
+  color: #f7bd5f;
+}
+
+.hero-banner h1 {
+  margin: 0.35rem 0;
+  font-size: clamp(1.7rem, 3.8vw, 2.8rem);
+  line-height: 1.1;
+}
+
+.subtitle {
+  max-width: 70ch;
+  color: #dde3f6;
+  margin: 0 0 1rem;
+}
+
+.chip-row {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.chip {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: #f4f7ff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.chip-status {
+  border-color: rgba(247, 189, 95, 0.65);
+  color: #f7bd5f;
+}
+
+.grid-panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1rem;
+  animation: appear 480ms ease-out;
+}
+
+.panel h2 {
+  margin: 0 0 0.8rem;
+  font-size: 1.1rem;
+}
+
+.panel-wide {
+  grid-column: span 2;
+}
+
+.stack {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.row {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.inline-label {
+  min-width: 140px;
+}
+
+.inline-label.fill {
+  flex: 1;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.6rem 0.7rem;
+  font: inherit;
+  color: var(--ink);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 160px;
+}
+
+button {
+  background: linear-gradient(135deg, #1e4dd8, #356de8);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0.6rem 0.9rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(30, 77, 216, 0.25);
+}
+
+button.ghost {
+  background: #ffffff;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+button.action {
+  text-align: left;
+  background: linear-gradient(130deg, #0f2f85, #1f4cc5);
+}
+
+button.action.secondary {
+  background: linear-gradient(130deg, #8a4f04, #c36d00);
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.health-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fbfcff;
+}
+
+.health-left {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+.dot-idle {
+  background: #94a3b8;
+}
+
+.dot-ok {
+  background: #16a34a;
+}
+
+.dot-fail {
+  background: #dc2626;
+}
+
+.health-details {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: #0f172a;
+  color: #c7f4ff;
+  border-radius: 10px;
+  padding: 0.8rem;
+  font-size: 0.84rem;
+  max-height: 220px;
+  overflow: auto;
+}
+
+.response {
+  max-height: 420px;
+}
+
+.muted {
+  color: var(--muted);
+  margin: 0.2rem 0;
+}
+
+@media (max-width: 860px) {
+  .grid-panels {
+    grid-template-columns: 1fr;
+  }
+
+  .panel-wide {
+    grid-column: span 1;
+  }
+
+  .hero-banner {
+    padding: 1.25rem;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
